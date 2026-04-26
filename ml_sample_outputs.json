@@ -1,0 +1,53 @@
+{
+  "trace_id": "trace_34c611a12cfc2bd2",
+  "query": "Need a landing page for webinar registrations next week",
+  "model_name": "local_tfidf_cosine_similarity",
+  "model_version": "1.0.0",
+  "latency_ms": 0,
+  "top_match": {
+    "rank": 1,
+    "input_id": "lead_001",
+    "score": 0.2633,
+    "text": "I need a webinar funnel to collect registrations and send follow-up emails",
+    "input_type": "lead_message",
+    "source": "webinar_landing_page",
+    "metadata": {
+      "intent": "webinar_funnel"
+    }
+  },
+  "matches": [
+    {
+      "rank": 1,
+      "input_id": "lead_001",
+      "score": 0.2633,
+      "text": "I need a webinar funnel to collect registrations and send follow-up emails",
+      "input_type": "lead_message",
+      "source": "webinar_landing_page",
+      "metadata": {
+        "intent": "webinar_funnel"
+      }
+    },
+    {
+      "rank": 2,
+      "input_id": "lead_002",
+      "score": 0.2428,
+      "text": "Looking for a real estate landing page to capture property buyer enquiries",
+      "input_type": "lead_message",
+      "source": "real_estate_template",
+      "metadata": {
+        "intent": "real_estate_leads"
+      }
+    },
+    {
+      "rank": 3,
+      "input_id": "prompt_003",
+      "score": 0.0,
+      "text": "Create a premium coaching hero image for a sales funnel",
+      "input_type": "image_prompt",
+      "source": "ai_image_builder",
+      "metadata": {
+        "intent": "image_generation"
+      }
+    }
+  ]
+}
